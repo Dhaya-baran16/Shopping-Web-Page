@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Submitted</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">Jespher</a>
+            </div>
+            <ul class="menu">
+                <li class="menu-item"><a href="categories.html">Categories</a></li>
+                <li class="menu-item"><a href="mens.html">Men's</a></li>
+                <li class="menu-item"><a href="womens.html">Women's</a></li>
+                <li class="menu-item"><a href="jewelry.html">Jewelry</a></li>
+                <li class="menu-item"><a href="perfume.html">Perfume</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <body>
+        <div class="confirmation-container">
+            <h1>Thank You!</h1>
+            <p>Your order has been placed successfully.</p>
+            <p class="order-details">
+                <strong>Phone Number: 435243234 </strong> <span id="order-number"></span> <br>
+                <strong>Name: dhaya</strong> <span id="name"></span> <br>
+                <strong>Quantity: 2</strong> <span id="quantity"></span> <br>
+                <strong>Payment Method: Cash on Delivery</strong> <span id="payment-method"></span>
+            </p>
+            <p>We will notify you once your order is on its way.</p>
+            <a href="index.html" class="back-btn">Go Back to Home</a>
+        </div>
+    
+        <script>
+            // Retrieve the values from localStorage and display them
+            document.getElementById('order-number').innerText = localStorage.getItem('orderNumber');
+            document.getElementById('name').innerText = localStorage.getItem('name');
+            document.getElementById('quantity').innerText = localStorage.getItem('quantity');
+            document.getElementById('payment-method').innerText = localStorage.getItem('paymentMethod');
+            // After displaying the values, clear the data
+            localStorage.clear();
+
+        </script>
+    </body>
+
+    <script src="app.js"></script>
+</body>
+</html>
